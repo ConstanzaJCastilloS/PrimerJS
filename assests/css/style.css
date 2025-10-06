@@ -1,0 +1,74 @@
+* {
+    border: 0;
+    padding: 0
+}
+
+
+.roboto-condensed {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja-producto {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  background-color: rgb(52, 54, 48);
+  border: 0.5px;
+  border-color: silver;
+  border-radius: 15px;
+  height: 60dvh;
+  width: 40dvh;
+  color: bisque;
+  padding: 15px;
+}
+
+.imagen-producto {
+  display:flex;
+  background-image: url("../img/imagennote.jpg");
+  height: 30%;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+p {
+  font-size: x-large;
+  font-family: "Roboto Condensed";
+}
+
+.filaCantidad {
+  display: flex;       
+  align-items: center;        
+  flex-direction: row;     
+  gap: 10%;                   
+}
+
+.ordenbotones {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;       
+}
+
+
+button {
+width: 30px;
+height: 30px;
+background-color: rgb(238, 238, 214);
+font-size: x-large;
+border-radius: 5px;
+cursor: pointer;
+}
+

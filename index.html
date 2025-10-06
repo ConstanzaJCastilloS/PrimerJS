@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de compra</title>
+
+    <link rel="stylesheet" href="assests/css/style.css">
+    <link rel="icon" type="image/png" href="assests/img/favicon/favicon-16x16.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libertinus+Serif+Display&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+    <div class="caja-producto">
+        
+        <div class="imagen-producto"></div>
+        
+        <h2>Laptop Gamer AMD</h2>
+    
+        <p>Precio base: $<span class="precio-inicial"></span></p>
+       
+        <div class="filaCantidad">    
+           
+            <p>Cantidad:</p>
+           
+            <div class="ordenbotones">
+               
+                <button 
+                onclick=" 
+                let cantidadElementoRestar = document.querySelector('.cantidad');
+                let totalElementoRestar = document.querySelector('.valor-total');
+                let cantidadActual = Number(cantidadElementoRestar.innerHTML);
+                if (cantidadActual > 0) {
+                    cantidadActual--;
+                }
+                cantidadElementoRestar.innerHTML = cantidadActual;
+                totalElementoRestar.innerHTML = (cantidadActual * precio).toLocaleString();
+                "> - </button>
+                
+                
+                <span class="cantidad"> 0 unidades </span>
+              
+              
+                <button
+                onclick=" 
+                let cantidadElementoSumar = document.querySelector('.cantidad');
+                let totalElementoSumar = document.querySelector('.valor-total');
+                let cantidadActual = Number(cantidadElementoSumar.innerHTML);
+                cantidadActual++;
+                cantidadElementoSumar.innerHTML = cantidadActual;
+                totalElementoSumar.innerHTML = (cantidadActual * precio).toLocaleString();
+        "> + </button>
+           
+            </div>
+        </div>
+        <p>Total a pagar: $<span class="valor-total"></span> </p>     
+    </div>
+
+    <script src="./assests/js/index.js"></script>
+</body>
+
+</html>
